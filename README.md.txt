@@ -1,39 +1,45 @@
-# MRI Signal Simulation and Image Quality Analysis
+# MRI Signal and Reconstruction Framework
 
-## Project Overview
-This project demonstrates simplified MRI signal modeling using the Bloch equations, RF pulse interaction, and relaxation behavior (T1, T2). The goal is to simulate magnetization evolution and understand how MRI physics parameters influence signal behavior.
+## Overview
+This repository demonstrates core computational MRI concepts including:
 
-## Components
+- Bloch equation–based magnetization modeling
+- RF pulse simulation
+- k-space sampling and undersampling reconstruction
+- Gaussian noise modeling and quantitative evaluation
+- Basic DICOM image handling
+
+The project was developed as part of an MSc Biomedical Engineering thesis focused on MRI physics, signal behavior, and image quality analysis.
+
+---
+
+## Modules
 
 ### 1. Bloch Model
-- Magnetization evolution under static B0 field
-- RF pulse excitation
-- T1 and T2 relaxation modeling
-- Euler numerical integration
+Simulates magnetization evolution under static B0 field and RF excitation using numerical integration.
 
-### 2. RF and Gradient Simulation
-- Simplified RF pulse generation
-- Phase accumulation modeling
+### 2. RF Pulse Simulation
+Generates simplified RF pulse waveform for excitation modeling.
 
 ### 3. K-space and Reconstruction
-- Fourier Transform-based image reconstruction
-- Undersampling simulation
-- Visualization of sampling effects
+Demonstrates full and undersampled Fourier-based image reconstruction to visualize sampling effects.
 
-### 4. Noise and Analysis
-- Gaussian noise modeling
-- SSIM and MSE comparison
-- Signal quality evaluation
+### 4. Noise and Quantitative Analysis
+Applies Gaussian noise and evaluates image quality using MSE and SSIM metrics.
 
-### 5. DICOM Processing
-- Loading DICOM images
-- Quantitative mean intensity analysis
+### 5. DICOM Analysis
+Basic loading and intensity-based quantitative assessment of DICOM MRI images.
+
+---
 
 ## Tools Used
 - MATLAB
-- Numerical simulation
+- Numerical modeling
 - Fourier analysis
 - Image quality metrics
 
+---
+
 ## Purpose
-This repository was developed as part of an MSc Biomedical Engineering thesis focused on MRI signal behavior and image quality improvement.
+This framework was created to explore MRI signal formation, reconstruction principles, and quantitative image analysis in a controlled simulation environment.
+
